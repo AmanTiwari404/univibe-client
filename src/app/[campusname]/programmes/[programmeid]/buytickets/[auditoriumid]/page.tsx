@@ -108,7 +108,7 @@ const SelectSeatPage  = () => {
 
         return (
             <div>
-                {auditorium.auditorium.seats.map((seatType, index) => (
+                {auditorium.auditorium.seats.map((seatType: any, index: number) => (
                     <div className="seat-type" key={index}>
                         <h2>{seatType.type} - Rs. {seatType.price}</h2>
                         <div className='seat-rows'>
